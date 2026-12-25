@@ -1,0 +1,21 @@
+{
+  "business_name": "Maple Dental Studio",
+  "colors": { "primary": "#9b1c31", "text_on_primary": "#ffffff" },
+  "welcome_message": "Hi! I'm the Maple Dental Studio assistant. Ask me about services, prices, opening hours or insurance.",
+  "suggested_questions": [
+    "How much is a cleaning?",
+    "Are you open on Saturday?",
+    "Which insurance do you accept?",
+    "I'd like to book a visit"
+  ],
+  "lead_note": "Please don't include medical details.",
+  "contact": {
+    "phone": "(555) 555-0142",
+    "email": "hello@mapledental.example"
+  },
+  "allowed_origins": ["http://localhost:8100", "http://127.0.0.1:8100"],
+  "relevance_threshold": 0.7,
+  "top_k": 8,
+  "max_message_length": 500,
+  "rate_limit_per_minute": 10
+}

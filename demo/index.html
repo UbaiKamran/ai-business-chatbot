@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maple Dental Studio</title>
+<meta name="description" content="Demo website for a fictional dental clinic.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#a9d8ea">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#prices">Skip to prices</a>
+
+<header class="top">
+  <a class="brand" href="#top"><img src="logo.svg" alt="" width="36" height="36">Maple Dental Studio</a>
+  <nav aria-label="Main">
+    <a href="#treatments">Treatments</a>
+    <a href="#prices">Prices</a>
+    <a href="#hours">Hours</a>
+    <a href="#visit">Your visit</a>
+  </nav>
+  <a class="call" href="tel:+15555550142">(555) 555-0142</a>
+</header>
+
+<main id="top">
+  <div class="stage">
+    <div class="track" aria-hidden="true"><div class="scene"><canvas></canvas></div></div>
+
+    <section class="hero">
+      <h1><span>Know the price</span> <span>before you open wide</span></h1>
+      <div class="hero-foot">
+        <p>Family dentistry with a clear price list and a written estimate before any treatment starts.</p>
+        <button class="button" type="button" data-chat-open>Ask a question</button>
+      </div>
+      <button class="tag" type="button" hidden><span class="tag-name"></span><span class="tag-price"></span><span class="tag-ask">Ask about it</span></button>
+    </section>
+
+    <div id="treatments">
+      <section class="step"><div class="step-text"><div>
+        <h2>Cleaning</h2>
+        <p class="price">$110</p>
+        <p>A regular adult cleaning takes about 45 minutes. We usually suggest a visit every six months.</p>
+      </div></div></section>
+      <section class="step"><div class="step-text"><div>
+        <h2>Filling</h2>
+        <p class="price">$180</p>
+        <p>Tooth-colored composite, never silver amalgam. Most are finished in one visit. Two or more surfaces cost $240.</p>
+      </div></div></section>
+      <section class="step"><div class="step-text"><div>
+        <h2>Crown</h2>
+        <p class="price">$1,150</p>
+        <p>Porcelain, fitted over two visits about two weeks apart. You wear a temporary crown in between. Zirconia costs $1,250.</p>
+      </div></div></section>
+      <section class="step"><div class="step-text"><div>
+        <h2>Whitening</h2>
+        <p class="price">$395</p>
+        <p>About 75 minutes in the office. Or take a kit with custom trays home for two weeks, for $225.</p>
+      </div></div></section>
+      <section class="step"><div class="step-text"><div>
+        <h2>Clear aligners</h2>
+        <p class="price">$3,400 to $5,200</p>
+        <p>For adults and teens aged 14 and over. Most treatment takes 6 to 18 months, with a check-in about every eight weeks.</p>
+      </div></div></section>
+    </div>
+  </div>
+
+  <section id="prices" class="prices">
+    <div class="prices-head">
+      <h2>The price list</h2>
+      <p>US dollars, before insurance. Your dentist confirms the final cost in a written estimate. For treatment over $500, pay a 20% deposit and split the rest into up to 6 interest-free monthly payments.</p>
+    </div>
+    <div class="lists">
+      <section><h3>Exams and X-rays</h3><dl>
+        <div><dt>New patient visit, exam and X-rays</dt><dd>$149</dd></div>
+        <div><dt>Regular checkup exam</dt><dd>$65</dd></div>
+        <div><dt>Full mouth X-rays</dt><dd>$120</dd></div>
+        <div><dt>Urgent visit, exam and one X-ray</dt><dd>$95</dd></div></dl></section>
+      <section><h3>Cleanings</h3><dl>
+        <div><dt>Adult cleaning</dt><dd>$110</dd></div>
+        <div><dt>Child cleaning with fluoride varnish, under 14</dt><dd>$85</dd></div>
+        <div><dt>Deep cleaning, per quarter of the mouth</dt><dd>$240</dd></div></dl></section>
+      <section><h3>Fillings and crowns</h3><dl>
+        <div><dt>Filling, one surface</dt><dd>$180</dd></div>
+        <div><dt>Filling, two or more surfaces</dt><dd>$240</dd></div>
+        <div><dt>Porcelain crown</dt><dd>$1,150</dd></div>
+        <div><dt>Zirconia crown</dt><dd>$1,250</dd></div></dl></section>
+      <section><h3>Root canals and extractions</h3><dl>
+        <div><dt>Root canal, front tooth</dt><dd>$750</dd></div>
+        <div><dt>Root canal, premolar</dt><dd>$875</dd></div>
+        <div><dt>Root canal, molar</dt><dd>$1,100</dd></div>
+        <div><dt>Simple extraction</dt><dd>$190</dd></div></dl></section>
+      <section><h3>Whitening and aligners</h3><dl>
+        <div><dt>In-office whitening</dt><dd>$395</dd></div>
+        <div><dt>Take-home whitening kit</dt><dd>$225</dd></div>
+        <div><dt>Clear aligners, full treatment</dt><dd>$3,400 to $5,200</dd></div></dl></section>
+      <section><h3>Other</h3><dl>
+        <div><dt>Laughing gas, per visit</dt><dd>$70</dd></div>
+        <div><dt>Custom night guard</dt><dd>$320</dd></div></dl></section>
+    </div>
+  </section>
+
+  <section class="ask">
+    <h2>Ask the clinic, day or night</h2>
+    <p>The assistant answers from the clinic's own documents and shows where each answer came from. If it doesn't know, it says so and passes your question to the team.</p>
+    <ul>
+      <li><button type="button" data-chat-open="Do you help nervous patients?">Do you help nervous patients?</button></li>
+      <li><button type="button" data-chat-open="Can I pay in installments?">Can I pay in installments?</button></li>
+      <li><button type="button" data-chat-open="What should I bring to my first visit?">What should I bring to my first visit?</button></li>
+      <li><button type="button" data-chat-open="Do you accept Delta Dental?">Do you accept Delta Dental?</button></li>
+    </ul>
+  </section>
+
+  <section id="hours" class="hours">
+    <h2>When we're open</h2>
+    <ol>
+      <li data-day="1"><b>Monday</b><span class="bar" style="--from:8;--to:17">8:00 AM to 5:00 PM</span></li>
+      <li data-day="2"><b>Tuesday</b><span class="bar" style="--from:8;--to:17">8:00 AM to 5:00 PM</span></li>
+      <li data-day="3"><b>Wednesday</b><span class="bar" style="--from:10;--to:19">10:00 AM to 7:00 PM</span></li>
+      <li data-day="4"><b>Thursday</b><span class="bar" style="--from:8;--to:17">8:00 AM to 5:00 PM</span></li>
+      <li data-day="5"><b>Friday</b><span class="bar" style="--from:8;--to:15">8:00 AM to 3:00 PM</span></li>
+      <li data-day="6"><b>Saturday</b><span class="bar some" style="--from:9;--to:13">9:00 AM to 1:00 PM</span><small>First and third of the month only</small></li>
+      <li data-day="0"><b>Sunday</b><span class="closed">Closed</span></li>
+    </ol>
+  </section>
+
+  <section id="visit" class="visit">
+    <div>
+      <h2>Your visit</h2>
+      <p>Bring a photo ID and your insurance card if you have one, and arrive 10 minutes early to complete forms.</p>
+      <p>Plans change. Give us at least 24 hours' notice and it's free. Later changes are charged $50, and a missed appointment is charged $75.</p>
+    </div>
+    <div>
+      <h3>Insurance we accept</h3>
+      <p>Delta Dental PPO, Cigna Dental PPO, MetLife PDP Plus, Aetna Dental PPO and Guardian. We do not accept Medicaid or HMO dental plans.</p>
+      <h3>Getting here</h3>
+      <p>100 Example Street, Sampletown (a fictional address). Free patient parking behind the building. The entrance is step-free and wheelchair accessible.</p>
+      <h3>Contact</h3>
+      <p><a href="tel:+15555550142">(555) 555-0142</a><br><a href="mailto:hello@mapledental.example">hello@mapledental.example</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>Demo website. Fictional business.</strong></p>
+  <p>Maple Dental Studio is not a real clinic. Prices, hours and contact details are samples.</p>
+</footer>
+
+<script src="/widget.js" data-client="maple-dental" defer></script>
+</body>
+</html>
